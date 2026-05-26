@@ -11,3 +11,7 @@ Technologies utilisées
 
 Git
 Restic
+
+Auteur
+
+Moi-même
