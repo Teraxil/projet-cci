@@ -6,3 +6,8 @@ Objectifs
 
 git gut
 gotta git them all
+
+Technologies utilisées
+
+Git
+Restic
