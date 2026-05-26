@@ -20,3 +20,8 @@ Moi-même
 Contact
 
 /home/drosalys/Bureau/Cours/html_css/cci-git-practice/contact.txt
+
+## Installation
+
+1. Cloner le repository
+2. Lire le fichier README
