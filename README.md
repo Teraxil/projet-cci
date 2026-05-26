@@ -11,3 +11,7 @@ Technologies utilisées
 
 Git
 Restic
+
+Contact
+
+@see /contact.txt
