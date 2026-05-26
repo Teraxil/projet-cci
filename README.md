@@ -14,4 +14,3 @@ Restic
 
 Contact
 
-/home/drosalys/Bureau/Cours/html_css/cci-git-practice/contact.txt
