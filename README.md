@@ -12,6 +12,12 @@ Technologies utilisées
 Git
 Restic
 
+<<<<<<< HEAD
 Auteur
 
 Moi-même
+=======
+Contact
+
+/home/drosalys/Bureau/Cours/html_css/cci-git-practice/contact.txt
+>>>>>>> feature-ajout-contact
